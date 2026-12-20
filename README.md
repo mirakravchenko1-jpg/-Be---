@@ -32,7 +32,7 @@
         <h3>Мої практичні роботи за семестр</h3>
         <p>Нижче наведено перелік виконаних завдань:</p>
         <ul>
-          <li><a href="file:///C:/Users/Alyona/Downloads/11%D0%90.html" target="_blank">Практична робота №1: Створення веб-сторінки</a></li>
+          <li><a href="file:///C:/Users/Alyona/Downloads/11%D0%90.html" target="_blank">Практична робота №1</a></li>
           <li><a href="file:///C:/Users/Alyona/Downloads/forms%20(1).html%20%D0%B7%D0%B0%D0%B2%D0%B4%D0%B0%D0%BD%D0%BD%D1%8F" target="_blank">Практична робота №2.1</a></li>
           <li><a href="file:///C:/Users/Alyona/Downloads/forms%20(1).js%20%D0%B7%D0%B0%D0%B2%D0%B4%D0%B0%D0%BD%D0%BD%D1%8F" target="_blank">Практична робота №2.2</a></li>
           <li><a href="file:///C:/Users/Alyona/Downloads/forms%20(1).css%20%D0%B7%D0%B0%D0%B2%D0%B4%D0%B0%D0%BD%D0%BD%D1%8F" target="_blank">Практична робота №2.3</a></li>
