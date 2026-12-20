@@ -1,0 +1,42 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f9fafb;
+  font-size: 16pt;
+  padding: 12px;
+}
+
+form div {
+  margin-bottom: 10px;
+}
+
+input, select, textarea {
+  font-size: 18px;
+  margin: 6px 0;
+  padding: 6px;
+  border: 1px solid #999999;
+  border-radius: 4px;
+}
+
+button {
+  font-size: 14pt;
+  padding: 8px 14px;
+  border-radius: 4px;
+  margin-top: 8px;
+  border: 1px solid #666666;
+  cursor: pointer;
+}
+
+button[type="submit"] {
+  background-color: #dbeafe;
+}
+
+p {
+  margin-top: 14px;
+  padding: 8px;
+  font-weight: bold;
+  font-size: 16pt;
+  color: #333333;
+  background-color: #ffffff;
+  border-bottom: 2px solid #2563eb;
+  border-left: 5px solid #2563eb;
+}

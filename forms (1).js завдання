@@ -1,0 +1,49 @@
+document.querySelector('form').onsubmit = function(event) {
+	event.preventDefault();
+	console.log(event);
+	let form = event.target;
+
+	if (!form['agree'].checked) {
+		document.querySelector('label[for=agree]').style.color = "red";
+		document.querySelector('label[for=agree]').style.fontWeight = "bold";
+	}
+	else {
+		document.querySelector('label[for=agree]').style.color = null;
+		document.querySelector('label[for=agree]').style.fontWeight = null;
+
+		let message = form['name'].value || "Користувач";
+
+		if (form['age'].value) {
+			message += " (" + form['age'].value + " р.)";
+		}
+
+		if (form['birthdate'].value) {
+			message += " [дата нар.: " + form['birthdate'].value + "]";
+		}
+
+		if (form['education'].value == "school") message += " навчається в школі та ";
+		else if (form['education'].value == "univer") message += " навчається в універі та ";
+		else if (form['education'].value == "college") message += " навчається в коледжі та ";
+		else message += " просто ";
+
+		message += "обожнює ";
+		if (form['like'].value == "cats") message += "котиків";
+		else if (form['like'].value == "dogs") message += "песиків";
+		else if (form['like'].value == "both") message += "і котиків, і песиків";
+		else message += "тваринок";
+
+		message += " на " + form['loveLevel'].value + " з 10!";
+
+		if (form['petName'].value.trim() !== "") {
+			message += " Улюбленець: " + form['petName'].value + ".";
+		}
+
+		if (form['aboutPet'].value.trim() !== "") {
+			message += " Про нього: «" + form['aboutPet'].value + "»";
+		}
+
+		let newBlock = document.createElement('p');
+		newBlock.innerText = message;
+		document.querySelector("body").appendChild(newBlock);
+	} 
+};
